@@ -7,9 +7,8 @@
   <meta name="theme-color" content="#233F54">
   <title>Driver! Pull Over! — Wild Current Studio</title>
   <link rel="icon" href="./assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="./style.css">
-  <script src="./site.js" defer></script>
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="82fc38ea-f7a7-45ea-a3b9-4d94c88698ea" data-domains="ennoya1.github.io" data-exclude-search="true" data-exclude-hash="true" data-do-not-track="true"></script>
+  <link rel="stylesheet" href="./style.css?v=3">
+  <script src="./site.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-t="skip">Skip to content</a>
@@ -20,6 +19,7 @@
         <span data-t="title">Driver! Pull Over!</span>
       </a>
       <nav class="site-nav" id="site-nav" data-label="navigation" aria-label="Main navigation">
+        <a href="#bosses" data-t="bossNav">Bosses</a>
         <a href="#experience" data-t="experience">Experience</a>
         <a href="#gameplay" data-t="gameplay">Gameplay</a>
         <a href="#media" data-t="media">Media</a>
@@ -41,52 +41,100 @@
 
   <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="game-title">
+      <div class="hero-art" role="img" data-label="heroArt" aria-label="Game render of a packed bus, a flying crew member and Rocket Mr. Yellow on an Ant Town street.">
+        <div class="street"></div>
+        <div class="ink-splash"></div>
+        <div class="composition">
+          <div class="impact"></div>
+          <div class="bus-shadow"></div>
+          <img class="coach" src="./assets/livery-fleet.webp" width="1834" height="1104" fetchpriority="high" alt="">
+          <img class="worker" src="./assets/tumble.webp" alt="">
+          <img class="soda" src="./assets/can.webp" alt="">
+          <img class="banana" src="./assets/banana.webp" alt="">
+          <div class="projectile"><img src="./assets/rocket.webp" alt=""></div>
+        </div>
+        <div class="streaks"></div>
+      </div>
       <div class="hero-inner">
-        <div class="hero-copy">
-          <p class="status"><span data-t="development">In development</span></p>
-          <h1 id="game-title">
-            <span class="visually-hidden" data-t="title">Driver! Pull Over!</span>
-            <img class="wordmark" src="./assets/wordmark-en.webp" width="1035" height="521" alt="" fetchpriority="high">
-          </h1>
-          <div class="hero-description">
-            <p class="tagline" data-t="tagline">Four players. One bus. Zero professionalism.</p>
-            <p class="hero-summary" data-t="summary">A chaotic 1–4 player co-op comedy about running a bus service—and ruining it together.</p>
-            <div class="hero-actions">
-              <a class="button button-orange" href="#experience" data-t="watch">Watch gameplay</a>
-              <span class="platform" data-t="platform">Windows PC · Steam</span>
-            </div>
+        <div class="status"><span data-t="development">In development</span><i></i><span data-t="platform">Windows PC · Steam</span></div>
+        <h1 id="game-title">
+          <span class="visually-hidden" data-t="title">Driver! Pull Over!</span>
+          <img class="wordmark" src="./assets/wordmark-en.webp" width="1035" height="521" alt="" fetchpriority="high">
+        </h1>
+        <div class="hero-description">
+          <p class="tagline" data-t="tagline">Four players. One bus. Zero professionalism.</p>
+          <p class="hero-summary" data-t="summary">A 1–4 player co-op comedy about running a bus service—and ruining it together.</p>
+          <div class="hero-actions">
+            <a class="button button-orange watch" href="#experience"><span data-t="watch">Watch gameplay</span></a>
+            <a class="boss-link" href="#bosses"><span data-t="meet">Bosses</span><span aria-hidden="true">↓</span></a>
           </div>
         </div>
-
-        <figure class="hero-figure">
-          <div class="hero-art" aria-hidden="true">
-            <div class="comic-back">
-              <div class="street-mask"><div class="art-layer art-street"></div></div>
-            </div>
-            <div class="graphic-burst"></div>
-            <div class="art-layer art-bus"></div>
-            <div class="art-layer art-debris"></div>
-            <div class="hero-compact"></div>
-          </div>
-          <figcaption data-t="artCredit">Promotional render · Cricket Town</figcaption>
-        </figure>
+        <div class="paint" role="group" data-label="repaint" aria-label="Bus livery">
+          <span data-t="repaint">Bus livery</span>
+          <button type="button" data-paint="fleet" data-label="fleet" aria-label="Cream &amp; Jade" aria-pressed="true"></button>
+          <button type="button" data-paint="brick" data-label="brick" aria-label="Brick Red Line" aria-pressed="false"></button>
+          <button type="button" data-paint="night" data-label="night" aria-label="Night Shift Blue" aria-pressed="false"></button>
+          <button type="button" data-paint="maintenance" data-label="maintenance" aria-label="Workshop Yellow" aria-pressed="false"></button>
+        </div>
       </div>
     </section>
 
-    <section class="experience" id="experience" aria-labelledby="experience-title">
+    <section id="bosses" class="bosses" aria-labelledby="boss-title">
+      <div class="content-width">
+        <div class="boss-heading">
+          <h2 id="boss-title" data-t="bosses">Boss lineup</h2>
+          <div class="pager">
+            <span class="counter"><b>01</b> / 10</span>
+            <button type="button" data-step="-1" aria-label="Previous boss" data-label="previous">←</button>
+            <button type="button" data-step="1" aria-label="Next boss" data-label="next">→</button>
+          </div>
+        </div>
+        <div class="case-file" data-case="rocket_dog">
+          <div class="boss-art" aria-hidden="true">
+            <img src="./assets/rocket_dog.webp" loading="lazy" alt="">
+            <img class="boss-rocket" src="./assets/rocket.webp" loading="lazy" alt="">
+          </div>
+          <div class="boss-copy" aria-live="polite" aria-atomic="true">
+            <p class="case-tag"></p>
+            <h3>Rocket Mr. Yellow</h3>
+            <p class="case-note"></p>
+          </div>
+        </div>
+        <div class="lineup" role="group" data-label="pick" aria-label="Choose a boss"></div>
+      </div>
+    </section>
+
+    <section class="experience" id="experience" aria-labelledby="footage-title">
+      <div class="spotlight content-width">
+        <div class="spotlight-heading reveal">
+          <p class="context-label" data-t="gameplayClip">In-game footage · Ant Town</p>
+          <h2 id="footage-title" data-t="footageTitle">Just another<br>day on the job.</h2>
+          <p data-t="footageText">Mind the flying cars. Dogs may board in midair. The last bus goes straight through yours.</p>
+          <a class="clip-download" href="./assets/ant-town.mp4" download data-t="downloadVideo">Download MP4</a>
+        </div>
+        <figure class="spotlight-frame reveal">
+          <div class="footage" data-clip="./assets/ant-town.mp4">
+            <img src="./assets/ant-town.webp" width="1280" height="720" loading="lazy" decoding="async"
+              alt="The rocket crew’s bus with dogs sitting in every seat." data-alt="stopAlt">
+            <video muted playsinline loop preload="none" aria-label="Boss encounters in Ant Town" data-label="clipLabel"></video>
+            <button class="clip-toggle" type="button" data-t="playClip" hidden>Play clip</button>
+          </div>
+          <figcaption data-t="footageCaption">Rocket Mr. Yellow · Fare Inspector · Ghost Bus</figcaption>
+        </figure>
+      </div>
       <div class="reel-masthead">
         <div class="content-width">
-          <h2 id="experience-title" data-t="experience">Experience</h2>
-          <p data-t="experienceIntro">Depart as scheduled. On arrival, account for all passengers, crew, and remaining bodywork.</p>
+          <h2 id="experience-title" data-t="archive">On the Road</h2>
+          <p data-t="experienceIntro">Staged in-game. Please account for all passengers, staff and remaining bodywork.</p>
         </div>
       </div>
 
       <div class="reel-grid content-width">
-        <article class="reel-panel reel-lead" id="rival-bus" aria-labelledby="rival-title">
+        <article class="reel-panel" id="rival-bus" aria-labelledby="rival-title">
           <figure>
             <div class="reel-player">
               <video controls playsinline preload="none" width="1280" height="720"
-                aria-labelledby="rival-title" poster="./assets/rival-bus-poster.webp?v=2" src="./assets/rival-bus.mp4?v=2"></video>
+                aria-labelledby="rival-title" poster="./assets/rival-bus-poster.webp?v=3" src="./assets/rival-bus.mp4?v=3"></video>
               <button class="button button-orange reel-play" type="button" data-t="playVideo" aria-describedby="rival-title" hidden>Play video</button>
             </div>
             <figcaption>
@@ -94,7 +142,7 @@
                 <h3 id="rival-title" data-t="rivalVideo">Rival Bus Attack</h3>
                 <p data-t="rivalVideoText">Stray Dog Town · The competition pulls alongside. Both companies come away with fewer panels.</p>
               </div>
-              <a class="reel-download" href="./assets/rival-bus.mp4?v=2" download data-t="downloadVideo" aria-describedby="rival-title">Download MP4</a>
+              <a class="reel-download" href="./assets/rival-bus.mp4?v=3" download data-t="downloadVideo" aria-describedby="rival-title">Download MP4</a>
             </figcaption>
           </figure>
         </article>
@@ -102,7 +150,7 @@
           <figure>
             <div class="reel-player">
               <video controls playsinline preload="none" width="1280" height="720"
-                aria-labelledby="traffic-title" poster="./assets/traffic-chaos-poster.webp?v=2" src="./assets/traffic-chaos.mp4?v=2"></video>
+                aria-labelledby="traffic-title" poster="./assets/traffic-chaos-poster.webp?v=3" src="./assets/traffic-chaos.mp4?v=3"></video>
               <button class="button button-orange reel-play" type="button" data-t="playVideo" aria-describedby="traffic-title" hidden>Play video</button>
             </div>
             <figcaption>
@@ -110,7 +158,7 @@
                 <h3 id="traffic-title" data-t="trafficVideo">Traffic Chaos</h3>
                 <p data-t="trafficVideoText">Ant Town · One driver hits the brakes. The whole street makes it a group project.</p>
               </div>
-              <a class="reel-download" href="./assets/traffic-chaos.mp4?v=2" download data-t="downloadVideo" aria-describedby="traffic-title">Download MP4</a>
+              <a class="reel-download" href="./assets/traffic-chaos.mp4?v=3" download data-t="downloadVideo" aria-describedby="traffic-title">Download MP4</a>
             </figcaption>
           </figure>
         </article>
@@ -118,7 +166,7 @@
           <figure>
             <div class="reel-player">
               <video controls playsinline preload="none" width="1280" height="720"
-                aria-labelledby="drift-title" poster="./assets/bus-drift-poster.webp" src="./assets/bus-drift.mp4"></video>
+                aria-labelledby="drift-title" poster="./assets/bus-drift-poster.webp?v=3" src="./assets/bus-drift.mp4?v=3"></video>
               <button class="button button-orange reel-play" type="button" data-t="playVideo" aria-describedby="drift-title" hidden>Play video</button>
             </div>
             <figcaption>
@@ -126,31 +174,31 @@
                 <h3 id="drift-title" data-t="driftVideo">Handbrake Drift</h3>
                 <p data-t="driftVideoText">Cricket Town · The manual says the whole bus has to make the turn. Sideways counts.</p>
               </div>
-              <a class="reel-download" href="./assets/bus-drift.mp4" download data-t="downloadVideo" aria-describedby="drift-title">Download MP4</a>
+              <a class="reel-download" href="./assets/bus-drift.mp4?v=3" download data-t="downloadVideo" aria-describedby="drift-title">Download MP4</a>
+            </figcaption>
+          </figure>
+        </article>
+
+        <article class="reel-panel" id="cricket-town" aria-labelledby="cricket-title">
+          <figure>
+            <div class="reel-player">
+              <video controls playsinline preload="none" width="1280" height="720"
+                aria-labelledby="cricket-title" poster="./assets/stop.webp?v=3" src="./assets/cricket-preview.mp4?v=3"></video>
+              <button class="button button-orange reel-play" type="button" data-t="playVideo" aria-describedby="cricket-title" hidden>Play video</button>
+            </div>
+            <figcaption>
+              <div>
+                <h3 id="cricket-title" data-t="cricketVideo">First Shift</h3>
+                <p data-t="cricketText">Cricket Town · The timetable is set. The crew has other plans.</p>
+              </div>
+              <a class="reel-download" href="./assets/cricket-preview.mp4?v=3" download data-t="downloadVideo" aria-describedby="cricket-title">Download MP4</a>
             </figcaption>
           </figure>
         </article>
       </div>
     </section>
 
-    <section class="gameplay" id="gameplay" aria-labelledby="footage-title">
-      <div class="spotlight content-width">
-        <div class="spotlight-heading reveal">
-          <p class="context-label" data-t="gameplayClip">Gameplay footage</p>
-          <h2 id="footage-title" data-t="footageTitle">A shift in<br>Cricket Town.</h2>
-          <p data-t="footageText">There’s a route to run and a schedule to keep. The crew has other plans.</p>
-        </div>
-        <figure class="spotlight-frame reveal">
-          <div class="footage" data-clip="./assets/cricket-preview.mp4">
-            <img src="./assets/stop.webp" width="1600" height="900" loading="lazy" decoding="async"
-              alt="A green and cream bus pulled up at a stop on Cricket Town’s main road." data-alt="stopAlt">
-            <video muted playsinline loop preload="none" aria-label="A short in-game clip from Cricket Town" data-label="clipLabel"></video>
-            <button class="clip-toggle" type="button" data-t="playClip" hidden>Play clip</button>
-          </div>
-          <figcaption data-t="footageCaption">Captured in-game in Cricket Town</figcaption>
-        </figure>
-      </div>
-
+    <section class="gameplay" id="gameplay" aria-labelledby="drive-title">
       <article class="feature feature-drive" aria-labelledby="drive-title">
         <div class="feature-inner content-width">
           <div class="feature-copy reveal">
@@ -158,8 +206,8 @@
             <p data-t="driveText">Take the wheel. Run your route, pull into stops and try to keep a whole bus out of trouble in city traffic.</p>
           </div>
           <figure class="feature-image reveal">
-            <img src="./assets/drive.webp" width="1600" height="900" loading="lazy" decoding="async"
-              data-alt="driveAlt" alt="The old city bus drives down a street past the buildings in Cricket Town.">
+            <img src="./assets/workday.webp" width="1440" height="810" loading="lazy" decoding="async"
+              data-alt="driveAlt" alt="A cream and jade bus on a residential street in Ant Town.">
           </figure>
         </div>
       </article>
@@ -168,11 +216,11 @@
         <div class="feature-inner content-width">
           <div class="feature-copy reveal">
             <h2 id="survive-title" data-t="survive">Events</h2>
-            <p data-t="surviveText">Sell the tickets, handle the complaints and deal with whatever just happened in the aisle. Your coworkers might even help.</p>
+            <p data-t="surviveText">Sell tickets. Handle complaints. The kid in the fishbowl wants to go home. The guy behind him wants a biscuit.</p>
           </div>
           <figure class="feature-image reveal">
-            <img src="./assets/survive.webp" width="1600" height="900" loading="lazy" decoding="async"
-              data-alt="surviveAlt" alt="Grandma swings her cane in the aisle as two crew members reel.">
+            <img src="./assets/friends.webp" width="1440" height="810" loading="lazy" decoding="async"
+              data-alt="surviveAlt" alt="An orca calf wearing a fishbowl stands in the aisle with Mr. Yellow right behind.">
           </figure>
         </div>
       </article>
@@ -181,11 +229,11 @@
         <div class="feature-inner content-width">
           <div class="feature-copy reveal">
             <h2 id="chaos-title" data-t="chaos">Chaos</h2>
-            <p data-t="chaosText">One bad move can send people, props and pieces of the bus flying. The next problem is usually one you made yourselves.</p>
+            <p data-t="chaosText">The competition is poaching your customers. They’ve brought a bus full of dogs. Both doors are open.</p>
           </div>
           <figure class="feature-image reveal">
-            <img src="./assets/chaos.webp" width="1600" height="900" loading="lazy" decoding="async"
-              data-alt="chaosAlt" alt="Window frames and body panels fly across Cricket Town’s main road as the bus breaks apart.">
+            <img src="./assets/pack.webp" width="1440" height="810" loading="lazy" decoding="async"
+              data-alt="chaosAlt" alt="A rival bus full of dogs pulls alongside the crew.">
           </figure>
         </div>
       </article>
@@ -194,32 +242,32 @@
     <section class="media content-width" id="media" aria-labelledby="media-title">
       <div class="section-heading reveal">
         <h2 id="media-title" data-t="media">Media</h2>
-        <p data-t="galleryIntro">Screenshots from Cricket Town. Select any image to see it full size.</p>
+        <p data-t="galleryIntro">Scenes staged in Ant Town with in-game models. Select an image for a closer look.</p>
       </div>
       <div class="gallery">
-        <a class="gallery-photo reveal" href="./assets/dashboard.webp" data-gallery="photoDashboard">
-          <img src="./assets/dashboard-small.webp" width="800" height="450" loading="lazy" decoding="async" alt="">
-          <span data-t="photoDashboard">From the driver’s seat</span>
+        <a class="gallery-photo reveal" href="./assets/workshop.webp" data-gallery="photoTown">
+          <img src="./assets/workshop-small.webp" width="768" height="432" loading="lazy" decoding="async" alt="">
+          <span data-t="photoTown">Workshop Yellow on the morning run</span>
         </a>
-        <a class="gallery-photo reveal" href="./assets/cricket-town.webp" data-gallery="photoTown">
-          <img src="./assets/cricket-town-small.webp" width="800" height="450" loading="lazy" decoding="async" alt="">
-          <span data-t="photoTown">Cricket Town’s main road</span>
+        <a class="gallery-photo reveal" href="./assets/cab.webp" data-gallery="photoDashboard">
+          <img src="./assets/cab-small.webp" width="768" height="432" loading="lazy" decoding="async" alt="">
+          <span data-t="photoDashboard">Behind the wheel</span>
         </a>
-        <a class="gallery-photo reveal" href="./assets/survive.webp" data-gallery="photoSurvive">
-          <img src="./assets/survive-small.webp" width="800" height="450" loading="lazy" decoding="async" alt="">
-          <span data-t="photoSurvive">Trouble in the aisle</span>
+        <a class="gallery-photo reveal" href="./assets/friends2.webp" data-gallery="photoSurvive">
+          <img src="./assets/friends2-small.webp" width="768" height="432" loading="lazy" decoding="async" alt="">
+          <span data-t="photoSurvive">Two singles, please</span>
         </a>
-        <a class="gallery-photo reveal" href="./assets/chaos.webp" data-gallery="photoChaos">
-          <img src="./assets/chaos-small.webp" width="800" height="450" loading="lazy" decoding="async" alt="">
-          <span data-t="photoChaos">Parts sold separately</span>
+        <a class="gallery-photo reveal" href="./assets/haunt.webp" data-gallery="photoChaos">
+          <img src="./assets/haunt-small.webp" width="768" height="432" loading="lazy" decoding="async" alt="">
+          <span data-t="photoChaos">The last bus on a rainy night</span>
         </a>
-        <a class="gallery-photo reveal" href="./assets/coop.webp" data-gallery="photoCoop">
-          <img src="./assets/coop-small.webp" width="800" height="450" loading="lazy" decoding="async" alt="">
-          <span data-t="photoCoop">Two on the same shift</span>
+        <a class="gallery-photo reveal" href="./assets/pets.webp" data-gallery="photoCoop">
+          <img src="./assets/pets-small.webp" width="768" height="432" loading="lazy" decoding="async" alt="">
+          <span data-t="photoCoop">Every seat taken</span>
         </a>
-        <a class="gallery-photo reveal" href="./assets/stop.webp" data-gallery="photoStop">
-          <img src="./assets/stop-small.webp" width="800" height="450" loading="lazy" decoding="async" alt="">
-          <span data-t="photoStop">Pulling in at the stop</span>
+        <a class="gallery-photo reveal" href="./assets/shift1.webp" data-gallery="photoStop">
+          <img src="./assets/shift1-small.webp" width="768" height="432" loading="lazy" decoding="async" alt="">
+          <span data-t="photoStop">One more run before dark</span>
         </a>
       </div>
     </section>

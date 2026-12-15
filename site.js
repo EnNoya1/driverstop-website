@@ -8,7 +8,7 @@ const words = {
   menu: "菜单",
   gameplay: "玩法",
   experience: "体验",
-  experienceIntro: "照常发车。到站时请清点乘客、同事和剩余车身。",
+  experienceIntro: "游戏内摆拍 · 到站时请清点乘客、同事和剩余车身。",
   rivalVideo: "敌对公交追撞",
   rivalVideoText: "野狗镇 · 隔壁公司的司机贴上来谈竞争。双方都掉了几块车皮。",
   trafficVideo: "车流失控",
@@ -22,40 +22,54 @@ const words = {
   contact: "联系",
   development: "开发中",
   tagline: "四个人，一辆公交，没一个靠谱。",
-  summary: "一款 1–4 人合作喜剧。一起经营公交线路，顺便把它搞砸。",
+  summary: "一款 1–4 人合作公交喜剧。一起经营公交线路，顺便把它搞砸。",
   watch: "看实机",
   platform: "Windows PC · Steam",
-  artCredit: "宣传渲染 · 蟋蟀镇",
-  gameplayClip: "实机画面",
-  footageTitle: "蟋蟀镇的\n一班车。",
-  footageText: "路线已经排好，时刻表也写好了。至于车上那几位，他们有自己的安排。",
-  stopAlt: "绿白相间的老式公交停靠在蟋蟀镇主路的站台旁。",
-  clipLabel: "蟋蟀镇游戏实机短片",
+  gameplayClip: "蚂蚁镇 · 游戏内录制",
+  footageTitle: "蚂蚁镇的\n平常一天。",
+  footageText: "留神天上掉下来的车，阿黄会自己飞上来。夜里遇到末班车，给它让道也没用。",
+  stopAlt: "火箭阿黄的公交车，每个座位上都坐着一只狗。",
+  clipLabel: "蚂蚁镇 Boss 遭遇实录",
   playClip: "播放短片",
   pauseClip: "暂停短片",
-  footageCaption: "蟋蟀镇 · 游戏内录制",
+  footageCaption: "火箭阿黄 · 稽查飞碟 · 幽灵巴士",
   drive: "驾驶",
   driveText: "握紧方向盘，跑完线路，靠站上下客。顺便想办法让一整辆公交穿过城里的车流。",
-  driveAlt: "老式公交驶过蟋蟀镇主路和两侧的低楼。",
+  driveAlt: "米白青绿的公交驶过蚂蚁镇的住宅区。",
   survive: "事件",
-  surviveText: "卖票、听投诉，再看看过道里出了什么事。运气好的话，同事还能搭把手。",
-  surviveAlt: "老奶奶在车厢过道挥拐，两位玩家慌忙闪避。",
+  surviveText: "卖票、处理投诉、照顾乘客。戴鱼缸的那位想回家，站在他后面的那位想吃饼干。",
+  surviveAlt: "小虎鲸戴着鱼缸站在过道上，阿黄正在后面排队。",
   chaos: "混乱",
-  chaosText: "一个操作失误，人、道具和公交车零件都可能飞出去。接下来的麻烦多半也是你们自己惹的。",
-  chaosAlt: "公交散架时，车窗框架和车身面板飞过蟋蟀镇主路。",
-  galleryIntro: "在蟋蟀镇拍摄的游戏截图。选择图片即可放大查看。",
-  photoDashboard: "坐上驾驶位",
-  photoTown: "蟋蟀镇的主路",
-  photoSurvive: "过道里出事了",
-  photoChaos: "零件另售",
-  photoCoop: "两个人同一班",
-  photoStop: "公交到站",
+  chaosText: "隔壁公司来抢客了。这次他们带了满满一车阿黄，车门还开着。",
+  chaosAlt: "两辆公交并排行驶，隔壁车的乘客全是狗。",
+  galleryIntro: "蚂蚁镇 · 游戏内摆拍，点击放大。",
+  photoDashboard: "驾驶位 · 下一站直行",
+  photoTown: "检修黄，今天也照常出车",
+  photoSurvive: "这两位怎么收票？",
+  photoChaos: "雨夜的末班车",
+  photoCoop: "隔壁全是熟面孔",
+  photoStop: "日落之后还有一班",
   aboutTitle: "一家非常正常的\n公交公司。",
   aboutGame: "最多四人一起运营公交。照顾好乘客，保住车，顺便管管你的同事。祝你好运。",
   planned: "Windows PC · 计划登陆 Steam",
   studio: "两个人的独立游戏团队，专做一起玩就容易乱起来的游戏。",
   business: "商务联系",
   backTop: "返回顶部",
+  bosses: "BOSS 图鉴",
+  bossNav: "BOSS 图鉴",
+  meet: "看 BOSS 图鉴",
+  previous: "上一个 Boss",
+  next: "下一个 Boss",
+  pick: "选择 Boss",
+  repaint: "换涂装",
+  fleet: "原厂 · 米白青绿",
+  brick: "砖红线",
+  night: "夜班蓝",
+  maintenance: "检修黄",
+  archive: "出车实录",
+  cricketVideo: "第一班车",
+  cricketText: "蟋蟀镇 · 路线已经排好，时刻表也写好了。至于车上那几位，他们有自己的安排。",
+  heroArt: "蚂蚁镇的公交满载出发，员工和火箭阿黄一起飞过镜头。游戏模型宣传渲染。",
   closeImage: "关闭大图",
 };
 
@@ -68,7 +82,7 @@ const labelNodes = [...document.querySelectorAll("[data-label]")].map((node) => 
 const languageButtons = document.querySelectorAll("[data-language]");
 const wordmark = document.querySelector(".wordmark");
 const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
-const pointer = window.matchMedia("(min-width: 761px) and (hover: hover) and (pointer: fine)");
+const pointer = window.matchMedia("(min-width: 901px) and (hover: hover) and (pointer: fine)");
 const languageKey = "driverstop:language";
 const description = document.querySelector('meta[name="description"]');
 const englishDescription = description.content;
@@ -107,7 +121,6 @@ setLanguage(startingLanguage());
 for (const button of languageButtons) {
   button.addEventListener("click", () => {
     const next = button.dataset.language;
-    if (next === language) return;
     setLanguage(next);
     try {
       localStorage.setItem(languageKey, next);
@@ -158,7 +171,7 @@ window.addEventListener("scroll", () => {
     header.classList.toggle("is-away", position > header.offsetHeight && delta > 0 && !nav.classList.contains("is-open"));
   });
 }, { passive: true });
-window.matchMedia("(min-width: 761px)").addEventListener("change", closeMenu);
+window.matchMedia("(min-width: 901px)").addEventListener("change", closeMenu);
 
 const hero = document.querySelector(".hero");
 const art = document.querySelector(".hero-art");
@@ -237,6 +250,112 @@ lightbox?.addEventListener("close", () => {
   activePhoto?.focus({ preventScroll: true });
   activePhoto = null;
 });
+
+
+const bosses = [
+  { id: "rocket_dog", name: ["Rocket Mr. Yellow", "火箭阿黄"],
+    tag: ["Pets on board", "违规携带宠物"],
+    note: ["Every seat is taken by a dog. The doors open. One of them has a rocket strapped to his back.", "整车坐满了阿黄。车门刚开，第一只就飞过来了。"] },
+  { id: "ghost_bus", name: ["Ghost Bus", "幽灵巴士"],
+    tag: ["Last run · Rain", "雨夜末班车"],
+    note: ["It passes straight through your bus. Count the passengers again. You’ve picked up a few.", "它能从你的车里穿过去。等你回头清点人数，会发现多了几位乘客。"] },
+  { id: "mother", name: ["Mother Orca", "虎鲸妈妈"],
+    tag: ["School pickup", "家长接送"],
+    note: ["Her calf is on board. She’s here to pick him up. Please stand clear of the roof.", "小虎鲸在你车上。妈妈来接他了。请勿在车顶等候。"] },
+  { id: "grandma_rematch", name: ["Turbo Granny", "涡轮老太太"],
+    tag: ["A return customer", "乘客回访"],
+    note: ["You threw her off the bus last shift. She’s back with a turbocharged wheelchair and a basket of eggs.", "上趟把她丢下了车。这趟她给轮椅加了涡轮，还带了一篮鸡蛋。"] },
+  { id: "ufo2", name: ["Interplanetary Fare Inspector", "星际票务稽查飞碟"],
+    tag: ["Fare review", "票价复核"],
+    note: ["A car just landed in your lane. That’s the fare inspector. If you’ve lost the roof, count your passengers.", "查票的来了。它刚把一辆轿车扔在你面前，车顶没了还会吸走乘客。"] },
+  { id: "trike2", name: ["The Fisherman", "钓鱼佬"],
+    tag: ["Catch of the day", "沿线垂钓"],
+    note: ["First he reels in a piece of your bus. A few casts later, there’s a coworker in the back of his trike.", "第一竿钓走车上的零件。第二竿收线时，看看同事还在不在。"] },
+  { id: "fog_factory", name: ["Snow’s Mobile Fog Works", "白雪制雾厂"],
+    tag: ["Mobile workforce", "流动作业"],
+    note: ["The boss throws apples from the roof. The crew are coming over to your bus. They’ve brought their own tools.", "厂长在车顶扔苹果，工人正准备跳上你的车。他们自带工具。"] },
+  { id: "scooter_crew", name: ["Neon Scooter Crew", "鬼火仔"],
+    tag: ["Two over capacity", "超员两人"],
+    note: ["Three riders. One scooter. When the front wheel comes up, duck. Here come the cigarette packs.", "一辆电瓶车，三个人。前轮离地的时候，当心迎面飞来的烟盒。"] },
+  { id: "neon_sedan", name: ["Four-Wheel Menace", "鬼火野马"],
+    tag: ["Unsafe lane change", "强行并线"],
+    note: ["The underglow has cycled through seven colors. The turn signal hasn’t blinked once. Here it comes.", "底盘灯换了七种颜色，转向灯一次没亮。它要并线了。"] },
+  { id: "rival", name: ["Rival Bus", "敌对公交车"],
+    tag: ["Direct competition", "同业竞争"],
+    note: ["The other company wants your route. More specifically, it wants the exact lane you’re in.", "隔壁公司坚持和你走同一条线路。具体到同一条车道。"] },
+];
+const lineup = document.querySelector(".lineup");
+const panel = document.querySelector(".case-file");
+const portrait = panel.querySelector("img");
+let selected = 0;
+const toNumber = i => String(i + 1).padStart(2, "0");
+const buttons = bosses.map(({id}, index) => {
+  const button = document.createElement("button");
+  button.type = "button";
+  const image = new Image();
+  image.src = "./assets/" + id + "-icon.webp";
+  image.alt = "";
+  image.loading = "lazy";
+  button.append(image);
+  button.addEventListener("click", () => selectBoss(index));
+  lineup.append(button);
+  return button;
+});
+function renderBio() {
+  const lang = language === "zh" ? 1 : 0;
+  const boss = bosses[selected];
+  panel.querySelector(".case-tag").textContent = boss.tag[lang];
+  panel.querySelector("h3").textContent = boss.name[lang];
+  panel.querySelector(".case-note").textContent = boss.note[lang];
+  buttons.forEach((button, i) => {
+    button.title = bosses[i].name[lang];
+    button.setAttribute("aria-label", button.title);
+    button.setAttribute("aria-pressed", String(i === selected));
+  });
+}
+function selectBoss(index) {
+  selected = (index + bosses.length) % bosses.length;
+  const {id} = bosses[selected];
+  panel.dataset.case = id;
+  portrait.src = "./assets/" + id + ".webp";
+  document.querySelector(".counter b").textContent = toNumber(selected);
+  renderBio();
+  if (!reduced.matches) {
+    portrait.animate([{ transform: "translateX(7%) rotate(4deg)" }, { transform: "none" }], {duration: 270, easing: "ease-out"});
+  }
+}
+renderBio();
+document.addEventListener("site-language", renderBio);
+for (const button of document.querySelectorAll("[data-step]")) {
+  button.addEventListener("click", () => selectBoss(selected + Number(button.dataset.step)));
+}
+document.querySelector(".bosses").addEventListener("keydown", event => {
+  if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
+  event.preventDefault();
+  const step = event.key === "ArrowLeft" ? -1 : 1;
+  selectBoss(event.key === "Home" ? 0 : event.key === "End" ? bosses.length - 1 : selected + step);
+  if (lineup.contains(event.target)) buttons[selected].focus({preventScroll:true});
+});
+let touchX;
+panel.addEventListener("pointerdown", event => {
+  if (event.pointerType !== "touch" || !event.isPrimary) return;
+  touchX = event.clientX;
+  panel.setPointerCapture(event.pointerId);
+});
+panel.addEventListener("pointerup", event => {
+  if (event.pointerType !== "touch" || !event.isPrimary) return;
+  const delta = event.clientX - touchX;
+  if (Math.abs(delta) > 44) selectBoss(selected + (delta < 0 ? 1 : -1));
+});
+const paints = document.querySelectorAll("[data-paint]");
+const coach = document.querySelector(".coach");
+for (const choice of paints) {
+  choice.addEventListener("click", () => {
+    if (choice.getAttribute("aria-pressed") === "true") return;
+    coach.src = "./assets/livery-" + choice.dataset.paint + ".webp";
+    for (const option of paints) option.setAttribute("aria-pressed", String(option === choice));
+  });
+}
 
 const footage = document.querySelector("[data-clip]");
 const video = footage?.querySelector("video");
@@ -334,6 +453,14 @@ if (reelVideos.length) {
       !["/driverstop-website/", "/driverstop-website/index.html"].includes(pathname) ||
       [navigator.doNotTrack, window.doNotTrack, navigator.msDoNotTrack]
         .some(value => value === "1" || value === "yes")) return;
+
+  const script = document.createElement("script");
+  script.src = "https://cloud.umami.is/script.js";
+  Object.assign(script.dataset, {
+    websiteId: "82fc38ea-f7a7-45ea-a3b9-4d94c88698ea", domains: hostname,
+    excludeSearch: "true", excludeHash: "true", doNotTrack: "true",
+  });
+  document.head.append(script);
 
   const milestones = [10, 30, 60];
   let next = 0;
