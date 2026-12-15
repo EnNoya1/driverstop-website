@@ -837,3 +837,13 @@ html[lang="zh-CN"] .spotlight h2, html[lang="zh-CN"] .about h2 { line-height: 1.
   *, *::before, *::after { transition-duration: .001ms !important; animation-duration: .001ms !important; }
   .motion-ready .reveal { opacity: 1; transform: none; }
 }
+
+/* Compact captions and a single media download drawer. */
+.reel-panel figcaption { align-items: baseline; }
+.reel-panel figcaption p { margin-top: .25rem; }
+.press-downloads { margin: 1.6rem 0 0; border-top: 1px solid currentColor; padding-top: 1rem; }
+.press-downloads summary { cursor: pointer; font-weight: 700; width: fit-content; }
+.press-downloads ul { display: flex; flex-wrap: wrap; gap: .55rem 1.5rem; padding-left: 1.15rem; margin-block: .65rem 0; }
+.press-downloads a { text-decoration: underline; text-underline-offset: .18em; }
+.contact .contact-placeholder { overflow-wrap: anywhere; }
+@media (max-width: 500px) { .press-downloads ul { display: grid; gap: .45rem; } }
